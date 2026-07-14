@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohammed Muneeb Kashif - Software Engineering Student, AI Enthusiast, and Full Stack Web Developer. View projects, skills, education, and contact details.">
+    <title>Mohammed Muneeb Kashif | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-mark">
+            <span>M</span>MK
+        </div>
+        <div class="preloader-bar"><span></span></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Ambient 3D background layer -->
+    <canvas class="particle-field" id="particleField"></canvas>
+    <div class="aurora-blob aurora-one"></div>
+    <div class="aurora-blob aurora-two"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Scroll progress bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <!-- Header & Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">M</span>MK
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#strengths" class="nav-link">Strengths</a>
+                <a href="#contact" class="nav-link btn-contact-nav">Contact Me</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-background"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-tag reveal" data-reveal="fade">Welcome to my Portfolio</span>
+                    <h1 class="hero-name reveal" data-reveal="up">Mohammed Muneeb Kashif</h1>
+                    <h2 class="hero-title reveal" data-reveal="up" data-reveal-delay="1">
+                        <span id="typedRole">Software Engineering Student</span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-summary reveal" data-reveal="up" data-reveal-delay="2">
+                        Motivated and dedicated Software Engineering student at COMSATS University Islamabad, Sahiwal Campus, with a CGPA of 3.72/4.00. Passionate about Artificial Intelligence, Machine Learning, Full Stack Web Development, and Software Engineering. I enjoy building practical software solutions that solve real-world problems.
+                    </p>
+                    <div class="hero-actions reveal" data-reveal="up" data-reveal-delay="3">
+                        <a href="#contact" class="btn btn-primary magnetic"><span>Get In Touch</span></a>
+                        <a href="#projects" class="btn btn-secondary magnetic"><span>View Work</span></a>
+                    </div>
+                    <div class="hero-socials reveal" data-reveal="up" data-reveal-delay="4">
+                        <a href="https://github.com/muneeb718" target="_blank" aria-label="GitHub" class="social-icon magnetic"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/muneeb-khan-8a716038a" target="_blank" aria-label="LinkedIn" class="social-icon magnetic"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:muneebkhanmuneeb718@gmail.com" aria-label="Email" class="social-icon magnetic"><i class="far fa-envelope"></i></a>
+                        <a href="tel:+923194254977" aria-label="Phone" class="social-icon magnetic"><i class="fas fa-phone-alt"></i></a>
+                    </div>
+
+                    <div class="hero-stats reveal" data-reveal="up" data-reveal-delay="5">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3.72" data-decimals="2">0</span>
+                            <span class="stat-label">CGPA / 4.00</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="4">0</span>
+                            <span class="stat-label">Core Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="4">0</span>
+                            <span class="stat-label">Semesters Done</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Floating Orbit Visual -->
+                <div class="hero-visual reveal" data-reveal="scale">
+                    <div class="orbit-scene">
+                        <div class="orbit-core">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="orbit-ring ring-one">
+                            <span class="orbit-node"><i class="fab fa-python"></i></span>
+                            <span class="orbit-node"><i class="fab fa-php"></i></span>
+                            <span class="orbit-node"><i class="fab fa-js"></i></span>
+                        </div>
+                        <div class="orbit-ring ring-two">
+                            <span class="orbit-node"><i class="fas fa-brain"></i></span>
+                            <span class="orbit-node"><i class="fas fa-database"></i></span>
+                            <span class="orbit-node"><i class="fas fa-network-wired"></i></span>
+                        </div>
+                        <div class="orbit-ring ring-three">
+                            <span class="orbit-node"><i class="fab fa-react"></i></span>
+                            <span class="orbit-node"><i class="fab fa-git-alt"></i></span>
+                        </div>
+                        <div class="orbit-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-cue" aria-label="Scroll down">
+                <span class="scroll-cue-mouse"><span></span></span>
+            </a>
+        </section>
+
+        <!-- About Section & Career Objective -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text-card reveal" data-reveal="left" data-tilt>
+                        <h3>Career Objective</h3>
+                        <p>
+                            To obtain an internship in Software Engineering, Artificial Intelligence, or Full Stack Web Development where I can apply my academic knowledge, strengthen my programming and software development skills, contribute to real-world projects, and learn from experienced professionals. I aim to build innovative software solutions while continuously improving my technical expertise and preparing for a successful career in the software industry.
+                        </p>
+                    </div>
+                    <div class="about-info-card reveal" data-reveal="right" data-tilt>
+                        <h3>Quick Information</h3>
+                        <ul class="info-list">
+                            <li><strong>Name:</strong> Mohammed Muneeb Kashif</li>
+                            <li><strong>Role:</strong> Software Engineering Student</li>
+                            <li><strong>Location:</strong> Sahiwal, Punjab, Pakistan</li>
+                            <li><strong>Education:</strong> BS Software Engineering (COMSATS)</li>
+                            <li><strong>CGPA:</strong> 3.72 / 4.00</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education-section" id="education">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">Education</h2>
+                <div class="timeline">
+                    <!-- COMSATS -->
+                    <div class="timeline-item reveal" data-reveal="left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024 – 2028 (Expected)</span>
+                            <h3>Bachelor of Science in Software Engineering</h3>
+                            <h4 class="institution">COMSATS University Islamabad, Sahiwal Campus</h4>
+                            <p class="timeline-meta">Current Semester: 4th | CGPA: 3.72/4.00 | Semesters Completed: 3</p>
+                            <div class="coursework">
+                                <strong>Relevant Coursework:</strong>
+                                <div class="course-tags">
+                                    <span>Programming Fundamentals</span>
+                                    <span>Object-Oriented Programming</span>
+                                    <span>Data Structures & Algorithms</span>
+                                    <span>Database Systems</span>
+                                    <span>Digital Logic Design</span>
+                                    <span>Computer Networks</span>
+                                    <span>Operating Systems</span>
+                                    <span>Software Engineering</span>
+                                    <span>Web Development</span>
+                                    <span>Artificial Intelligence Fundamentals</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FSc Pre-Engineering -->
+                    <div class="timeline-item reveal" data-reveal="left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Graduated</span>
+                            <h3>Higher Secondary School Certificate (FSc Pre-Engineering)</h3>
+                            <h4 class="institution">Government Graduate College Sahiwal</h4>
+                            <p class="timeline-meta">Marks: 950 / 1200</p>
+                        </div>
+                    </div>
+
+                    <!-- Matriculation -->
+                    <div class="timeline-item reveal" data-reveal="left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Graduated</span>
+                            <h3>Secondary School Certificate (Matriculation)</h3>
+                            <h4 class="institution">Government Comprehensive School Sahiwal</h4>
+                            <p class="timeline-meta">Marks: 964 / 1100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">Technical & Soft Skills</h2>
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>HTML5, CSS3, JavaScript</li>
+                            <li>React.js, Bootstrap</li>
+                            <li>Responsive Web Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-server"></i>
+                            <h3>Backend Development</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>PHP</li>
+                            <li>REST API Development</li>
+                            <li>Backend Architecture</li>
+                        </ul>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-database"></i>
+                            <h3>Database Technologies</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>MongoDB, MySQL</li>
+                            <li>SQL Query Optimization</li>
+                            <li>Database Design & Integrity</li>
+                        </ul>
+                    </div>
+
+                    <!-- Programming Languages -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>C++, JavaScript, PHP</li>
+                            <li>HTML5, Python</li>
+                        </ul>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-brain"></i>
+                            <h3>AI & Machine Learning</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Machine Learning Fundamentals</li>
+                            <li>Data Preprocessing & NLP</li>
+                            <li>Text Classification & Fake News Detection</li>
+                        </ul>
+                    </div>
+
+                    <!-- Networking -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-network-wired"></i>
+                            <h3>Networking</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Cisco Packet Tracer</li>
+                            <li>VLAN Configuration</li>
+                            <li>IP Addressing, Routing, & Topology Design</li>
+                        </ul>
+                    </div>
+
+                    <!-- Development Tools -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-tools"></i>
+                            <h3>Development Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Git & GitHub</li>
+                            <li>Visual Studio Code</li>
+                        </ul>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-users"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Problem Solving</li>
+                            <li>Team Collaboration</li>
+                            <li>Time Management</li>
+                        </ul>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="skill-card reveal" data-reveal="up" data-tilt>
+                        <div class="skill-header">
+                            <i class="fas fa-language"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>English (Fluent)</li>
+                            <li>Urdu (Native)</li>
+                            <li>Punjabi (Regional)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">Academic Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1: NewsGuard AI -->
+                    <div class="project-card reveal" data-reveal="up" data-tilt>
+                        <div class="project-tag">AI / ML Project</div>
+                        <div class="project-body">
+                            <h3>NewsGuard AI — Fake News Detection</h3>
+                            <p class="project-description">
+                                AI-based fake news detection system that identifies whether a news article is genuine or fake using machine learning techniques and natural language processing (NLP).
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Data preprocessing, text cleaning, feature extraction, model training and evaluation</li>
+                                <li>Applied NLP concepts including text vectorization and classification algorithms</li>
+                                <li>Gained experience in AI model development and complete ML workflow</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Python</span>
+                                <span>Machine Learning</span>
+                                <span>NLP</span>
+                                <span>scikit-learn</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Gesture Controlled Car -->
+                    <div class="project-card reveal" data-reveal="up" data-tilt>
+                        <div class="project-tag">Hardware / Embedded Systems</div>
+                        <div class="project-body">
+                            <h3>Gesture Controlled Car</h3>
+                            <p class="project-description">
+                                Gesture-controlled robotic vehicle that responds to hand movements in real time using sensors and a microcontroller with wireless communication.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Implemented wireless gesture recognition using accelerometer sensor</li>
+                                <li>Integrated embedded hardware with sensor-based movement control</li>
+                                <li>Achieved real-time robotic control through hardware-software integration</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>ESP32</span>
+                                <span>Gyro Sensor</span>
+                                <span>MPU6050 IMU</span>
+                                <span>L298N Driver</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Bus Ticket Management System -->
+                    <div class="project-card reveal" data-reveal="up" data-tilt>
+                        <div class="project-tag">Full Stack Web Project</div>
+                        <div class="project-body">
+                            <h3>Bus Ticket Management System</h3>
+                            <p class="project-description">
+                                Web-based bus ticket reservation and management system with complete frontend and backend functionality.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Implemented passenger registration, bus scheduling, seat reservation, and ticket generation</li>
+                                <li>Built admin dashboard with full CRUD operations and role-based authentication</li>
+                                <li>Designed normalized relational database schema for data integrity</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Hotel Network Infrastructure Design -->
+                    <div class="project-card reveal" data-reveal="up" data-tilt>
+                        <div class="project-tag">Computer Networks Project</div>
+                        <div class="project-body">
+                            <h3>Hotel Network Infrastructure</h3>
+                            <p class="project-description">
+                                Designed a complete enterprise network topology for a multi-floor hotel environment using Cisco Packet Tracer.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Implemented VLAN segmentation for Guest, Staff, Management, Security, and POS departments</li>
+                                <li>Configured inter-VLAN routing, IP addressing, and DHCP for automated assignment</li>
+                                <li>Designed secure network topology with router and switch configurations</li>
+                            </ul>
+                            <div class="project-tech">
+                                <span>Cisco Packet Tracer</span>
+                                <span>VLAN</span>
+                                <span>DHCP</span>
+                                <span>Routing & Switching</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strengths Section -->
+        <section class="strengths-section" id="strengths">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">Core Strengths</h2>
+                <div class="strengths-grid">
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Problem Solving</h3>
+                        <p>Excels at analyzing complex problems and delivering efficient solutions.</p>
+                    </div>
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-users-cog"></i></div>
+                        <h3>Team Collaboration</h3>
+                        <p>Experienced in working with teams to achieve shared project goals.</p>
+                    </div>
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-comments"></i></div>
+                        <h3>Communication</h3>
+                        <p>Able to clearly present technical ideas to both technical and non-technical audiences.</p>
+                    </div>
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Quick Learning</h3>
+                        <p>Rapidly picks up new technologies, frameworks, and concepts.</p>
+                    </div>
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-hourglass-half"></i></div>
+                        <h3>Time Management</h3>
+                        <p>Effectively manages deadlines and balances multiple projects simultaneously.</p>
+                    </div>
+                    <div class="strength-card reveal" data-reveal="up" data-tilt>
+                        <div class="strength-icon"><i class="fas fa-palette"></i></div>
+                        <h3>Creativity & Detail</h3>
+                        <p>Delivers quality output with careful attention to code quality and design.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <h2 class="section-title reveal" data-reveal="up">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info reveal" data-reveal="left">
+                        <h3>Let's Connect</h3>
+                        <p class="contact-intro">I'm currently seeking internships and opportunities to apply my technical knowledge and grow. Feel free to reach out via email, phone, or connect with me on social platforms.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="far fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <h4>Email</h4>
+                                    <a href="mailto:muneebkhanmuneeb718@gmail.com">muneebkhanmuneeb718@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="detail-text">
+                                    <h4>Phone</h4>
+                                    <a href="tel:+923194254977">+92 319 4254977</a>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="detail-text">
+                                    <h4>Location</h4>
+                                    <span>Sahiwal, Punjab, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form (Standard Portfolio Feature) -->
+                    <div class="contact-form-card reveal" data-reveal="right" data-tilt>
+                        <h3>Send a Message</h3>
+                        <form class="contact-form" id="contactForm" action="#" method="POST">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Hi Muneeb, I'd like to talk about..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block magnetic">
+                                <span id="formBtnText">Send Message</span>
+                            </button>
+                            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Mohammed Muneeb Kashif. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/muneeb718" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://linkedin.com/in/muneeb-khan-8a716038a" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="https://muneeb718.github.io/portfolio" target="_blank"><i class="fas fa-globe"></i> Live Portfolio</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 36 36" class="btt-ring">
+            <circle cx="18" cy="18" r="16"></circle>
+            <circle cx="18" cy="18" r="16" class="btt-ring-fill" id="bttRingFill"></circle>
+        </svg>
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
